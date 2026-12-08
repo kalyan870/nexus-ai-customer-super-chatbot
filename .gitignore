@@ -8,3 +8,5 @@ frontend/dist/
 
 .vercel
 .env*
+!.env.example
+!backend/.env.example
