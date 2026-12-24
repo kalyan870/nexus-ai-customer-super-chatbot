@@ -10,6 +10,12 @@ NEXUS AI is a full-stack **AI Customer Super Chatbot** featuring multi-persona s
 
 **[Open the live application →](https://nexus-ai-customer-super-chatbot.vercel.app)** · **[Cloudflare Workers →](https://nexus-ai-customer-super-chatbot.saragadamkalyan068-fdc.workers.dev)** · **[Firebase →](https://nexus-ai-chatbot-bcb66.web.app)** · **[GitHub Pages →](https://kalyan870.github.io/nexus-ai-customer-super-chatbot/)**
 
+## Live preview
+
+![Live screenshot of NEXUS AI — Customer Super Chatbot](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://nexus-ai-customer-super-chatbot.vercel.app)
+
 ## Portfolio highlights
 
 - Built a **3-zone SaaS Customer Super Chatbot** with switchable AI specialist personas, persistent conversation sessions, inline Order Tracking cards, and per-message CSAT ratings.
