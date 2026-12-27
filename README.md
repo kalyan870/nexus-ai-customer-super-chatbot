@@ -1,5 +1,13 @@
 # NEXUS AI — Customer Super Chatbot
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://nexus-ai-customer-super-chatbot.vercel.app)
+
+🌐 **Live App:** [https://nexus-ai-customer-super-chatbot.vercel.app](https://nexus-ai-customer-super-chatbot.vercel.app)
+
+<!-- live-demo:end -->
+
+
 > **Enterprise AI customer support, order tracking, and ticket triage powered by Neon PostgreSQL, Clerk Auth, and Cloudflare Edge.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20NEXUS%20AI-10B981?style=for-the-badge)](https://nexus-ai-customer-super-chatbot.vercel.app)
